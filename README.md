@@ -1,5 +1,5 @@
 <h1 align="center">Hey 👋, I'm Anwesha Routray</h1>
-<h3 align="center">💻 Computer Science Engineer | Front-End Web Dev | Java Enthusiast</h3>
+<h3 align="center">💻 SDET | QA Engineer | Automation Tester</h3>
 
 - 📧 Mail me at **anwesharout044@gmail.com**
 
